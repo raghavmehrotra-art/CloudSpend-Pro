@@ -1,2 +1,6 @@
 
 .env
+.libx_venv
+__pycache__/
+*.pyc
+*.pyo
